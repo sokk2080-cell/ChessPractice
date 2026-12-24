@@ -1,0 +1,37 @@
+test_clamping (test_selection.SelectionTests.test_clamping) ... ok
+test_crop_with_origin (test_selection.SelectionTests.test_crop_with_origin) ... ok
+test_negative_monitor_origin_and_reverse_drag (test_selection.SelectionTests.test_negative_monitor_origin_and_reverse_drag) ... ok
+test_real_screenshot (test_selection.SelectionTests.test_real_screenshot) ... skipped 'No external screenshot fixture'
+test_reject_invalid (test_selection.SelectionTests.test_reject_invalid) ... ok
+test_scaled_selection (test_selection.SelectionTests.test_scaled_selection) ... ok
+test_mapping (test_vision.Tests.test_mapping) ... ok
+test_synthetic_start (test_vision.Tests.test_synthetic_start) ... ok
+test_turn (test_vision.Tests.test_turn) ... ok
+test_ambiguous_square (test_tracker.TrackerTests.test_ambiguous_square) ... ok
+test_equal_candidates (test_tracker.TrackerTests.test_equal_candidates) ... ok
+test_eval (test_tracker.TrackerTests.test_eval) ... ok
+test_long_sequence (test_tracker.TrackerTests.test_long_sequence) ... ok
+test_recover_after_bad_frame (test_tracker.TrackerTests.test_recover_after_bad_frame) ... ok
+test_reject_contradiction (test_tracker.TrackerTests.test_reject_contradiction) ... ok
+test_skip_four (test_tracker.TrackerTests.test_skip_four) ... ok
+test_asymmetric_frame (test_gridfit.GridTests.test_asymmetric_frame) ... ok
+test_exact (test_gridfit.GridTests.test_exact) ... ok
+test_no_grid (test_gridfit.GridTests.test_no_grid) ... ok
+test_ambiguity_rejected (test_opening.OpeningTests.test_ambiguity_rejected) ... ok
+test_cached_templates (test_opening.OpeningTests.test_cached_templates) ... ok
+test_incomplete_board_rejected (test_opening.OpeningTests.test_incomplete_board_rejected) ... ok
+test_opening_after_first_and_second_move_both_orientations (test_opening.OpeningTests.test_opening_after_first_and_second_move_both_orientations) ... ok
+test_recover_six_and_after_bad_frame (test_opening.OpeningTests.test_recover_six_and_after_bad_frame) ... ok
+test_timeout_returns_without_position (test_opening.OpeningTests.test_timeout_returns_without_position) ... ok
+test_adaptation_keeps_original (test_continuity.ContinuityTests.test_adaptation_keeps_original) ... ok
+test_anchor_unchanged (test_continuity.ContinuityTests.test_anchor_unchanged) ... ok
+test_changed_square_not_locked (test_continuity.ContinuityTests.test_changed_square_not_locked) ... ok
+test_independent_screenshot_black (test_continuity.ContinuityTests.test_independent_screenshot_black) ... ok
+test_partial_templates_roundtrip (test_continuity.ContinuityTests.test_partial_templates_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 1.063s
+
+OK (skipped=1)
+
+29 tests passed, one skipped (optional external screenshot test). The two included cropped real screenshots were tested independently: templates from the White screenshot correctly classified 64/64 squares on the Black screenshot. Python syntax compilation passed. The python-chess dependency could not be installed in this environment, so full legal-game integration, Stockfish and live Windows GUI/overlay were not tested. No guarantee of uninterrupted recognition.
